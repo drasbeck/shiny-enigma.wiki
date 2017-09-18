@@ -1,0 +1,1 @@
+On the night June 23, 1923, the stars aligned and the world was cast into darkness. Only the scholars and adventurers of The Lodge of the Shining Path Through the Shadow of Night Into the Enigmatic Sepulchre (know colloquially as Shining Enigma to the members) have the resolve and the knowledge to penetrate the enigma and win back the sun.
